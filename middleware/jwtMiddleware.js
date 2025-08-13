@@ -1,5 +1,5 @@
 
-//import jwt
+
 const jwt = require('jsonwebtoken')
 
 const jwtMiddleware = (req, res, next) => {
